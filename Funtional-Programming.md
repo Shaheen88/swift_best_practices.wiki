@@ -1,3 +1,7 @@
+
+SWIFT IS A LOT LIKE SCALA [http://leverich.github.io/swiftislikescala/]
+
+
 What is Functional Programming?
 
 Functional Programming is a way of writing software application using only pure function and immutable values.
